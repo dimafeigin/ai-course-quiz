@@ -1,0 +1,65 @@
+/* הערכים לפי style-guide.md */
+:root {
+  --bg: #F9F6EC;
+  --surface: #FFFFFF;
+  --primary: #2446EB;
+  --text: #181A28;
+  --muted: #5C5E6B;
+  --ok: #1B7A4B;
+  --error: #B3362C;
+  --radius: 10px;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 400 16px/1.5 Rubik, sans-serif;
+}
+
+.screen {
+  max-width: 480px;
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin: 0 auto;
+  padding: 28px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+h1, h2, p { margin: 0; }
+h1 { font-size: 32px; font-weight: 700; line-height: 1.2; }
+h2 { font-size: 17px; font-weight: 700; }
+
+.eyebrow { font-size: 14px; color: var(--primary); }
+.muted { color: var(--muted); }
+
+.card {
+  padding: 18px;
+  border-radius: var(--radius);
+  background: var(--surface);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow-wrap: anywhere;
+}
+
+.ok { color: var(--ok); }
+.error { color: var(--error); }
+
+.btn {
+  min-height: 52px;
+  border-radius: var(--radius);
+  font: 500 17px Rubik, sans-serif;
+  cursor: pointer;
+}
+.btn-secondary {
+  border: 1px solid var(--primary);
+  background: transparent;
+  color: var(--primary);
+}
+.btn:focus-visible { outline: 3px solid var(--text); outline-offset: 2px; }

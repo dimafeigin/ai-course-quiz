@@ -1,0 +1,8 @@
+# רק קובצי האתר וה-SQL עולים ל-GitHub. כל השאר נשאר במחשב.
+/*
+!/.gitignore
+!/index.html
+!/css/
+!/js/
+!/supabase/
+.env*
